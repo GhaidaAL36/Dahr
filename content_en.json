@@ -1,0 +1,234 @@
+{
+  "description": "Discover Earth's fascinating geological eras by clicking the wanted period",
+  "Cambrian": {
+    "titleSection": {
+      "subtitle": "Explore the world of",
+      "title": "Cambrian Era"
+    },
+    "heroSection": {
+      "image": "assets/background-1.jpg",
+      "imageAlt": "",
+      "heading": "The Dawn of Complex Life",
+      "description": "Over 500 million years ago, Earth’s oceans became the stage for one of the most remarkable events in natural history — the Cambrian Explosion. This period saw the sudden emergence of complex marine ecosystems filled with extraordinary creatures like Trilobites, Anomalocaris, and Hallucigenia. From shallow reefs to deep ocean floors, life evolved at an unprecedented pace, setting the foundation for the rich biodiversity we see today. The Cambrian Era was not just the birth of new species — it was the dawn of a thriving and diverse planet."
+    },
+    "cards": [
+      {
+        "image": "assets/trilobite.png",
+        "imageAlt": "Trilobite",
+        "title": "Trilobite",
+        "description": "One of the earliest marine arthropods with a hard exoskeleton. Trilobites were abundant on the Cambrian sea floor and had a wide variety of shapes and sizes."
+      },
+      {
+        "image": "assets/Anomalocaris.png",
+        "imageAlt": "Anomalocaris",
+        "title": "Anomalocaris",
+        "description": "A large and unusual predator reaching up to 1 meter in length, Anomalocaris was one of the top hunters of the Cambrian oceans, using its movable jaws to catch prey."
+      },
+      {
+        "image": "assets/Hallucigenia.png",
+        "imageAlt": "Hallucigenia",
+        "title": "Hallucigenia",
+        "description": "A tiny, bizarre worm-like creature covered with spines on its back. For a long time, its anatomy puzzled scientists, making it one of the strangest Cambrian fossils."
+      }
+    ],
+    "event": {
+      "image": "assets/event-1.jpg",
+      "imageAlt": "The Cambrian Explosion",
+      "title": "The Cambrian Explosion",
+      "description": "The Cambrian Explosion was a remarkable period over 500 million years ago when life on Earth rapidly diversified. During this time, most major animal groups appeared in a relatively short geological span, transforming the oceans into vibrant ecosystems filled with complex organisms. This sudden burst of evolution laid the foundation for the rich biodiversity we see today."
+    }
+  },
+
+  "Devonian": {
+    "titleSection": {
+      "subtitle": "Explore the world of",
+      "title": "Devonian Era"
+    },
+    "heroSection": {
+      "image": "assets/background-2.jpg",
+      "imageAlt": "Devonian Era Background",
+      "heading": "The Age of Fishes and Early Land Explorers",
+      "description": "About 419 to 359 million years ago, the Devonian Era witnessed the rise of giant fish and the first vertebrates venturing onto land. This period marked a significant evolutionary leap with creatures like Dunkleosteus dominating the seas and Tiktaalik bridging the gap between water and land. The Devonian set the foundation for terrestrial life and rich marine biodiversity."
+    },
+    "cards": [
+      {
+        "image": "assets/Dunkleosteus.png",
+        "imageAlt": "Dunkleosteus",
+        "title": "Dunkleosteus",
+        "description": "A massive armored fish with powerful jaws, Dunkleosteus was one of the top marine predators of the Devonian seas."
+      },
+      {
+        "image": "assets/Tiktaalik.png",
+        "imageAlt": "Tiktaalik",
+        "title": "Tiktaalik",
+        "description": "A fish-like creature with strong fins capable of supporting itself on land, Tiktaalik represents a crucial evolutionary link between fish and amphibians."
+      },
+      {
+        "image": "assets/Hyneria.png",
+        "imageAlt": "Hyneria",
+        "title": "Hyneria",
+        "description": "A large freshwater predatory fish that inhabited Devonian rivers and lakes."
+      }
+    ],
+    "event": {
+      "image": "assets/event-devonian.jpg",
+      "imageAlt": "First Amphibians",
+      "title": "Emergence of the First Amphibians",
+      "description": "The Devonian Era is famous for the appearance of the first amphibians—vertebrates that began to explore life on land. This evolutionary milestone marked the transition from aquatic to terrestrial ecosystems."
+    }
+  },
+
+  "Permian": {
+    "titleSection": {
+      "subtitle": "Explore the world of",
+      "title": "Permian Period"
+    },
+    "heroSection": {
+      "image": "assets/background-3.jpg",
+      "imageAlt": "Permian Period Background",
+      "heading": "The Era of Giant Reptiles and Dramatic Change",
+      "description": "The Permian Period, spanning from about 299 to 252 million years ago, was a time of immense reptilian dominance and significant environmental shifts. Giant reptiles like Dimetrodon roamed vast landscapes, while the Earth's climate fluctuated drastically. This period ended with the largest mass extinction in Earth's history, wiping out nearly 90% of species and paving the way for new life forms in the following eras."
+    },
+    "cards": [
+      {
+        "image": "assets/Dimetrodon.png",
+        "imageAlt": "Dimetrodon",
+        "title": "Dimetrodon",
+        "description": "A large reptile with a distinctive sail on its back, Dimetrodon was a dominant predator of the Permian landscapes."
+      },
+      {
+        "image": "assets/Edaphosaurus.png",
+        "imageAlt": "Edaphosaurus",
+        "title": "Edaphosaurus",
+        "description": "A herbivorous reptile characterized by its sail-like structure, Edaphosaurus was one of the early synapsids of the Permian."
+      },
+      {
+        "image": "assets/Gorgonopsid.png",
+        "imageAlt": "Gorgonopsid",
+        "title": "Gorgonopsid",
+        "description": "Ferocious predatory synapsids with saber-like teeth, Gorgonopsids were top hunters before the Permian extinction."
+      }
+    ],
+    "event": {
+      "image": "assets/event-permian-extinction.jpg",
+      "imageAlt": "Permian Mass Extinction",
+      "title": "The Great Permian Mass Extinction",
+      "description": "The Permian Period ended with the largest extinction event in Earth's history, known as the 'Great Dying.' Approximately 90% of all marine and terrestrial species vanished, reshaping the planet's biodiversity and enabling the rise of the dinosaurs in subsequent periods."
+    }
+  },
+  "Triassic": {
+    "titleSection": {
+      "subtitle": "Explore the world of",
+      "title": "Triassic Period"
+    },
+    "heroSection": {
+      "image": "assets/background-4.jpg",
+      "imageAlt": "Triassic Period Background",
+      "heading": "The Dawn of Dinosaurs and Mammals",
+      "description": "The Triassic Period, from about 252 to 201 million years ago, marked the recovery of life after the Permian extinction. This era saw the first true dinosaurs like Herrerasaurus roaming the land, alongside the earliest mammals. The Earth's climate was generally hot and dry, with vast deserts and changing landscapes setting the stage for the Mesozoic Era."
+    },
+    "cards": [
+      {
+        "image": "assets/Herrerasaurus.png",
+        "imageAlt": "Herrerasaurus",
+        "title": "Herrerasaurus",
+        "description": "One of the earliest known dinosaurs, Herrerasaurus was a swift predator that hunted small to medium prey during the Triassic."
+      },
+      {
+        "image": "assets/Coelophysis.png",
+        "imageAlt": "Coelophysis",
+        "title": "Coelophysis",
+        "description": "A slender, fast-running dinosaur, Coelophysis was among the first theropods to thrive in Triassic ecosystems."
+      },
+      {
+        "image": "assets/Adelobasileus.png",
+        "imageAlt": "Adelobasileus",
+        "title": "Adelobasileus",
+        "description": "An early mammaliform, Adelobasileus is considered a transitional species bridging reptiles and true mammals."
+      }
+    ],
+    "event": {
+      "image": "assets/event-triassic.jpg",
+      "imageAlt": "Recovery After Permian Extinction",
+      "title": "Recovery and Rise of New Species",
+      "description": "Following the catastrophic Permian extinction, the Triassic Period was a time of recovery and evolutionary innovation. New groups like dinosaurs and mammals emerged, adapting to diverse environments and setting the foundation for future dominance."
+    }
+  },
+  "Jurassic": {
+    "titleSection": {
+      "subtitle": "Explore the world of",
+      "title": "Jurassic Period"
+    },
+    "heroSection": {
+      "image": "assets/background-5.jpg",
+      "imageAlt": "Jurassic Period Background",
+      "heading": "The Age of Giants",
+      "description": "The Jurassic Period, spanning from about 201 to 145 million years ago, was dominated by gigantic dinosaurs roaming lush forests and vast floodplains. This era saw the evolution of iconic species like Brachiosaurus and Stegosaurus, alongside the first birds such as Archaeopteryx. The climate was warm and humid, supporting diverse ecosystems both on land and in the oceans."
+    },
+    "cards": [
+      {
+        "image": "assets/Brachiosaurus.png",
+        "imageAlt": "Brachiosaurus",
+        "title": "Brachiosaurus",
+        "description": "A massive, long-necked herbivore that browsed the treetops of Jurassic forests."
+      },
+      {
+        "image": "assets/Stegosaurus.png",
+        "imageAlt": "Stegosaurus",
+        "title": "Stegosaurus",
+        "description": "Known for its distinctive plated back and spiked tail, Stegosaurus was a well-armored herbivore."
+      },
+      {
+        "image": "assets/Archaeopteryx.png",
+        "imageAlt": "Archaeopteryx",
+        "title": "Archaeopteryx",
+        "description": "One of the earliest birds, Archaeopteryx showcases the evolutionary link between dinosaurs and modern birds."
+      }
+    ],
+    "event": {
+      "image": "assets/event-jurassic.jpg",
+      "imageAlt": "Diversification of Dinosaurs",
+      "title": "Diversification of Dinosaurs",
+      "description": "During the Jurassic, dinosaurs diversified into many forms, from giant sauropods to fierce theropods. This period also marked the rise of the first birds, signaling a major evolutionary step."
+    }
+  },
+
+  "Cretaceous": {
+    "titleSection": {
+      "subtitle": "Explore the world of",
+      "title": "Cretaceous Period"
+    },
+    "heroSection": {
+      "image": "assets/background-6.jpg",
+      "imageAlt": "Cretaceous Period Background",
+      "heading": "The Last Age of Dinosaurs",
+      "description": "The Cretaceous Period, lasting from about 145 to 66 million years ago, was the final chapter of the Mesozoic Era. This era featured diverse dinosaur species like Tyrannosaurus rex and Triceratops, flourishing in varied ecosystems. It ended with a massive extinction event that wiped out most dinosaurs, paving the way for mammals to rise."
+    },
+    "cards": [
+      {
+        "image": "assets/Tyrannosaurus.png",
+        "imageAlt": "Tyrannosaurus rex",
+        "title": "Tyrannosaurus rex",
+        "description": "One of the most famous and fearsome carnivorous dinosaurs, known for its massive size and powerful jaws."
+      },
+      {
+        "image": "assets/Triceratops.png",
+        "imageAlt": "Triceratops",
+        "title": "Triceratops",
+        "description": "A large herbivorous dinosaur characterized by its three horns and a large bony frill protecting its neck."
+      },
+      {
+        "image": "assets/Velociraptor.png",
+        "imageAlt": "Velociraptor",
+        "title": "Velociraptor",
+        "description": "A small but agile predator known for its speed and intelligence, often hunting in packs."
+      }
+    ],
+    "event": {
+      "image": "assets/event-cretaceous-extinction.jpg",
+      "imageAlt": "Cretaceous-Paleogene Extinction",
+      "title": "The Cretaceous-Paleogene Extinction",
+      "description": "This period ended with one of the most famous mass extinction events, triggered by a massive asteroid impact. It led to the extinction of nearly all dinosaurs and many other species, making way for mammals and birds to dominate the Earth."
+    }
+  }
+}

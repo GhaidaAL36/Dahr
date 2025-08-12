@@ -1,0 +1,32 @@
+{
+  "Cambrian": {
+    "title": "Cambrian Period",
+    "desc": "The Cambrian Period witnessed a massive biological explosion in marine life, with creatures like the trilobite dominating the seas for the first time in their diverse and armored forms.",
+    "image": "trilobite"
+  },
+  "Devonian": {
+    "title": "Devonian Period",
+    "desc": "Known as the 'Age of Fishes,' this period saw the dominance of the giant predatory fish Dunkleosteus and the emergence of amphibians adapting to life on land.",
+    "image": "dunkleosteus"
+  },
+  "Permian": {
+    "title": "Permian Period",
+    "desc": "The Permian Period featured giant reptiles like Dimetrodon but was marked by the largest mass extinction in Earth's history, wiping out about 90% of species.",
+    "image": "Dimetrodon"
+  },
+  "Triassic": {
+    "title": "Triassic Period",
+    "desc": "The Triassic Period saw the first dinosaurs like Herrerasaurus appear, along with the emergence of small mammals for the first time.",
+    "image": "Herrerasaurus"
+  },
+  "Jurassic": {
+    "title": "Jurassic Period",
+    "desc": "The Jurassic Period was dominated by giant dinosaurs such as Brontosaurus and witnessed the appearance of the first birds like Archaeopteryx.",
+    "image": "Brontosaurus"
+  },
+  "Cretaceous": {
+    "title": "Cretaceous Period",
+    "desc": "This period marked the peak of dinosaurs like Tyrannosaurus rex and ended with their extinction due to a massive asteroid impact.",
+    "image": "Tyrannosaurus Rex"
+  }
+}
